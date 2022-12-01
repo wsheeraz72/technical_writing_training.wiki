@@ -66,6 +66,6 @@ Footer navigation
 
 <div align="left">
    <a href="https://www.youtube.com/watch?v=3Sd6S8Rni_8">
-        <img src="https://www.youtube.com/watch?v=3Sd6S8Rni_8/o.jpg" style"width:100%" />
+        <img src="https://img.youtube.com/vi/3Sd6S8Rni_8/0.jpg" style"width:100%" />
    </a>
 </div>
