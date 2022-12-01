@@ -65,7 +65,7 @@ Footer navigation
 ![](https://github.com/wsheeraz72/technical_writing_training/blob/main/image.jpeg)
 
 <div align="left">
-   <a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk">
-        <img src="https://www.youtube.com/watch?v=Z-vZuBXoCmk/o.jpg" style"width:100%" />
+   <a href="https://www.youtube.com/watch?v=3Sd6S8Rni_8">
+        <img src="https://www.youtube.com/watch?v=3Sd6S8Rni_8/o.jpg" style"width:100%" />
    </a>
 </div>
